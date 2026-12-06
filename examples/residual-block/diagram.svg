@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title description">
+  <title id="title">Two-layer identity residual block</title>
+  <desc id="description">The input x goes through two weight layers with a ReLU between them. An identity shortcut carries x to the element-wise addition. The result passes through a second ReLU.</desc>
+  <rect width="1120" height="350" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1b2a35" text-anchor="middle">
+    <text x="560" y="42" font-size="27" font-weight="700">Two-layer identity residual block</text>
+    <rect x="153" y="77" width="510" height="154" rx="15" fill="#edf4f7"/>
+    <text x="408" y="109" font-size="21" font-weight="700">Residual branch</text>
+
+    <g stroke="#283844" stroke-width="2" fill="#ffffff">
+      <rect x="25" y="150" width="83" height="64" rx="9"/>
+      <rect x="176" y="150" width="149" height="64" rx="9"/>
+      <rect x="364" y="150" width="85" height="64" rx="9" fill="#f7fafc"/>
+      <rect x="488" y="150" width="149" height="64" rx="9"/>
+      <circle cx="776" cy="182" r="30" fill="#fff6eb"/>
+      <rect x="845" y="150" width="92" height="64" rx="9"/>
+      <rect x="976" y="150" width="119" height="64" rx="9" fill="#eef6ee"/>
+    </g>
+
+    <path id="identity-shortcut" d="M132 182 V273 Q132 281 140 281 H768 Q776 281 776 273 V219" fill="none" stroke="#985021" stroke-width="2.4"/>
+    <path d="M770 224 L776 212 L782 224 Z" fill="#985021"/>
+    <g id="main-connectors" fill="none" stroke="#283844" stroke-width="2.2">
+      <path d="M108 182 H176"/>
+      <path d="M325 182 H364"/>
+      <path d="M449 182 H488"/>
+      <path d="M637 182 H746"/>
+      <path d="M806 182 H845"/>
+      <path d="M937 182 H976"/>
+    </g>
+    <g id="main-arrowheads" fill="#283844">
+      <path d="M164 176 L176 182 L164 188 Z"/>
+      <path d="M352 176 L364 182 L352 188 Z"/>
+      <path d="M476 176 L488 182 L476 188 Z"/>
+      <path d="M734 176 L746 182 L734 188 Z"/>
+      <path d="M833 176 L845 182 L833 188 Z"/>
+      <path d="M964 176 L976 182 L964 188 Z"/>
+    </g>
+    <circle cx="132" cy="182" r="4.5" fill="#283844"/>
+
+    <g font-size="19" font-weight="700">
+      <text x="66.5" y="176">Input</text>
+      <text x="250.5" y="176">Weight layer</text>
+      <text x="406.5" y="189">ReLU</text>
+      <text x="562.5" y="176">Weight layer</text>
+      <text x="891" y="189">ReLU</text>
+      <text x="1035.5" y="189">Output</text>
+    </g>
+    <g font-size="19">
+      <text x="66.5" y="200">x</text>
+      <text x="250.5" y="200">W₁</text>
+      <text x="562.5" y="200">W₂</text>
+      <text x="703" y="167" font-style="italic">F(x)</text>
+      <text x="776" y="191" font-size="32">+</text>
+      <text x="776" y="134">Element-wise add</text>
+      <text x="454" y="312" fill="#80401c">Identity shortcut · x</text>
+    </g>
+  </g>
+</svg>
